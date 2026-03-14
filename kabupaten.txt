@@ -1,0 +1,507 @@
+Tapanuli Utara
+Melawi
+Tangerang
+Bener Meriah
+Belitung Timur
+Kupang
+Kepulauan Aru
+Hulu Sungai Tengah
+Tanggamus
+Manggarai Barat
+Raja Ampat
+Nagekeo
+Kota Kupang
+Yalimo
+Gunungkidul
+Kota Tasikmalaya
+Lampung Timur
+Semarang
+Kota Jambi
+Bekasi
+Tojo Una Una
+Indramayu
+Aceh Besar
+Deiyai
+Kota Gunungsitoli
+Mesuji
+Kotawaringin Timur
+Kota Bima
+Kota Binjai
+Bolaang Mongondow Utara
+Bulukumba
+Bone
+Aceh Selatan
+Tana Tidung
+Ogan Komering Ilir
+Pasaman
+Kota Yogyakarta
+Kota Batam
+Manokwari Selatan
+Bengkayang
+Malinau
+Indragiri Hulu
+Kota Padang Sidempuan
+Buton Tengah
+Tegal
+Boyolali
+Kota Malang
+Minahasa Tenggara
+Kota Bontang
+Pamekasan
+Mamberamo Tengah
+Puncak
+Cirebon
+Bulungan
+Ogan Komering Ulu Selatan
+Kaur
+Lombok Tengah
+Poso
+Rokan Hulu
+Kota Madiun
+Kota Bau Bau
+Solok Selatan
+Trenggalek
+Karawang
+Majene
+Paniai
+Landak
+Barito Selatan
+Kota Pagar Alam
+Takalar
+Malaka
+Kota Bekasi
+Purbalingga
+Sambas
+Banggai
+Kutai Barat
+Sumba Barat
+Kota Dumai
+Kota Balikpapan
+Bireuen
+Kebumen
+Konawe Kepulauan
+Tanah Bumbu
+Labuhanbatu
+Ogan Ilir
+Bangli
+Sanggau
+Natuna
+Wonogiri
+Sinjai
+Sintang
+Sigi
+Nganjuk
+Blitar
+Kota Lubuk Linggau
+Sukamara
+Klaten
+Kota Langsa
+Dogiyai
+Kota Bogor
+Merangin
+Manokwari
+Ciamis
+Sarmi
+Tanah Laut
+Minahasa
+Tana Toraja
+Gorontalo Utara
+Bangka Barat
+Kota Denpasar
+Seluma
+Halmahera Timur
+Kota Serang
+Tanjung Jabung Timur
+Solok
+Musi Rawas Utara
+Banjar
+Bengkulu Tengah
+Kota Cirebon
+Maluku Barat Daya
+Lingga
+Aceh Tamiang
+Lombok Utara
+Asmat
+Sukoharjo
+Kota Banjar
+Kota Palopo
+Tabalong
+Bondowoso
+Boalemo
+Kota Sungai Penuh
+Lebong
+Toba
+Kepulauan Yapen
+Penukal Abab Lematang Ilir
+Lumajang
+Toraja Utara
+Ogan Komering Ulu Timur
+Lembata
+Boven Digoel
+Gresik
+Kota Ambon
+Pakpak Bharat
+Rote Ndao
+Demak
+Kutai Timur
+Aceh Tenggara
+Konawe Utara
+Wajo
+Katingan
+Buton Utara
+Donggala
+Hulu Sungai Utara
+Kerinci
+Lampung Utara
+Pangandaran
+Sampang
+Dharmasraya
+Rejang Lebong
+Pulau Morotai
+Waropen
+Sorong Selatan
+Lebak
+Cilacap
+Kota Administrasi Jakarta Timur
+Tulang Bawang
+Kota Surakarta
+Kolaka Utara
+Belu
+Langkat
+Kota Administrasi Jakarta Barat
+Kota Jayapura
+Kota Kediri
+Jember
+Pesawaran
+Mojokerto
+Mamuju
+Banggai Laut
+Brebes
+Ketapang
+Aceh Jaya
+Alor
+Barru
+Kota Payakumbuh
+Kota Manado
+Bengkulu Selatan
+Pegunungan Bintang
+Wonosobo
+Morowali Utara
+Kepulauan Sula
+Kota Palangkaraya
+Kota Administrasi Jakarta Selatan
+Padang Lawas Utara
+Yahukimo
+Gayo Lues
+Pidie Jaya
+Nduga
+Muko Muko
+Lampung Barat
+Bogor
+Fak Fak
+Pesisir Selatan
+Luwu
+Majalengka
+Kepulauan Talaud
+Muara Enim
+Banggai Kepulauan
+Hulu Sungai Selatan
+Padang Lawas
+Kota Depok
+Halmahera Utara
+Nias Selatan
+Kota Metro
+Kota Surabaya
+Berau
+Lanny Jaya
+Kota Pangkal Pinang
+Gowa
+Balangan
+Magetan
+Kepulauan Anambas
+Pulau Taliabu
+Timor Tengah Utara
+Pulang Pisau
+Buru Selatan
+Kota Prabumulih
+Buton
+Subang
+Jayawijaya
+Barito Utara
+Bengkulu Utara
+Pesisir Barat
+Malang
+Lombok Timur
+Aceh Barat Daya
+Lamongan
+Sukabumi
+Empat Lawang
+Kutai Kartanegara
+Minahasa Selatan
+Aceh Singkil
+Kota Gorontalo
+Maluku Tenggara
+Kepulauan Tanimbar
+Musi Banyuasin
+Kampar
+Sikka
+Musi Rawas
+Labuhanbatu Utara
+Toli Toli
+Barito Timur
+Agam
+Halmahera Selatan
+Kota Pematangsiantar
+Dairi
+Kubu Raya
+Deli Serdang
+Kota Tanjung Pinang
+Teluk Bintuni
+Pegunungan Arfak
+Sumedang
+Madiun
+Bungo
+Aceh Tengah
+Kepulauan Selayar
+Kolaka
+Jeneponto
+Kota Sukabumi
+Pelalawan
+Pringsewu
+Pasuruan
+Sarolangun
+Konawe Selatan
+Bintan
+Lombok Barat
+Kota Subulussalam
+Bombana
+Kuantan Singingi
+Bone Bolango
+Luwu Timur
+Merauke
+Tolikara
+Asahan
+Kota Blitar
+Intan Jaya
+Supiori
+Lampung Selatan
+Sumbawa
+Klungkung
+Samosir
+Tambrauw
+Muaro Jambi
+Sragen
+Kota Lhokseumawe
+Sorong
+Tapanuli Selatan
+Kota Bandung
+Kota Tidore Kepulauan
+Kendal
+Kota Ternate
+Purwakarta
+Pandeglang
+Puncak Jaya
+Jayapura
+Mahakam Ulu
+Ogan Komering Ulu
+Muna Barat
+Konawe
+Timor Tengah Selatan
+Bojonegoro
+Serdang Bedagai
+Jepara
+Mamuju Tengah
+Mandailing Natal
+Halmahera Barat
+Kota Cilegon
+Pacitan
+Manggarai
+Lahat
+Lima Puluh Kota
+Nabire
+Tasikmalaya
+Nunukan
+Temanggung
+Kota Tangerang Selatan
+Kolaka Timur
+Tuban
+Sumba Barat Daya
+Kota Palembang
+Murung Raya
+Pati
+Maros
+Morowali
+Bangka Tengah
+Nagan Raya
+Kota Pare Pare
+Badung
+Nias Utara
+Buol
+Kota Kotamobagu
+Rokan Hilir
+Kepulauan Meranti
+Maluku Tengah
+Kayong Utara
+Tebo
+Tapanuli Tengah
+Pidie
+Kota Pasuruan
+Gianyar
+Bantaeng
+Bengkalis
+Paser
+Kota Batu
+Mamberamo Raya
+Kota Pariaman
+Padang Pariaman
+Kotawaringin Barat
+Kota Pontianak
+Kepulauan Siau Tagulandang Biaro
+Kota Padang
+Kudus
+Buru
+Kota Tegal
+Maybrat
+Bangkalan
+Kota Medan
+Bolaang Mongondow
+Aceh Barat
+Kota Administrasi Jakarta Pusat
+Kota Cimahi
+Kota Tomohon
+Manggarai Timur
+Kota Probolinggo
+Polewali Mandar
+Sumenep
+Humbang Hasundutan
+Aceh Utara
+Ngada
+Teluk Wondama
+Kulon Progo
+Indragiri Hilir
+Pangkajene Kepulauan
+Magelang
+Sabu Raijua
+Muna
+Ende
+Wakatobi
+Kota Singkawang
+Pasangkayu
+Tulungagung
+Sumba Timur
+Sekadau
+Sidoarjo
+Kota Administrasi Jakarta Utara
+Barito Kuala
+Kepulauan Mentawai
+Kota Tarakan
+Rembang
+Karanganyar
+Tapin
+Bandung Barat
+Nias
+Mappi
+Kotabaru
+Grobogan
+Kota Banjarbaru
+Karo
+Pohuwato
+Probolinggo
+Kota Banda Aceh
+Mamasa
+Siak
+Kepulauan Sangihe
+Sumba Tengah
+Buton Selatan
+Garut
+Ngawi
+Kepahiang
+Serang
+Sidenreng Rappang
+Bantul
+Kota Solok
+Simalungun
+Banyuasin
+Parigi Moutong
+Enrekang
+Kota Kendari
+Dompu
+Minahasa Utara
+Luwu Utara
+Kota Tangerang
+Kota Tanjung Balai
+Bolaang Mongondow Selatan
+Lampung Tengah
+Aceh Timur
+Flores Timur
+Penajam Paser Utara
+Kapuas
+Bolaang Mongondow Timur
+Purworejo
+Kapuas Hulu
+Seram Bagian Timur
+Pekalongan
+Kota Bengkulu
+Jembrana
+Sumbawa Barat
+Soppeng
+Banjarnegara
+Labuhanbatu Selatan
+Kota Sorong
+Batang
+Keerom
+Sijunjung
+Tanah Datar
+Nias Barat
+Tanjung Jabung Barat
+Kota Banjarmasin
+Kota Mataram
+Ponorogo
+Tabanan
+Kota Bitung
+Kota Samarinda
+Tulang Bawang Barat
+Situbondo
+Pasaman Barat
+Karangasem
+Kota Bandar Lampung
+Kota Salatiga
+Kota Sawahlunto
+Sleman
+Halmahera Tengah
+Cianjur
+Banyuwangi
+Lamandau
+Batu Bara
+Kota Palu
+Kota Sabang
+Bangka Selatan
+Mimika
+Kota Makassar
+Seram Bagian Barat
+Kota Pekanbaru
+Kediri
+Kaimana
+Bima
+Banyumas
+Belitung
+Mempawah
+Seruyan
+Blora
+Gunung Mas
+Gorontalo
+Bandung
+Karimun
+Pemalang
+Kuningan
+Bangka
+Way Kanan
+Buleleng
+Kota Semarang
+Kota Tual
+Kota Pekalongan
+Biak Numfor
+Pinrang
+Batanghari
+Jombang
+Simeulue
